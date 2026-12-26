@@ -27,7 +27,7 @@ jobs:
           name: ClickForDado-v0.3-apk
           path: ClickForDado-v0.3.apk
       - name: Adjuntar al Release
-        if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: v0.3
           files: ClickForDado-v0.3.apk
